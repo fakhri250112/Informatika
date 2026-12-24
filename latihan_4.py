@@ -11,13 +11,21 @@ while True:
         l=int(input("Lebar?"))
         p=int(input("Panjang?"))
         print("Luas=", p*l)
+        print("Keliling =", 2*(p+l))
     elif choice == 2:
         a=int(input("alas?"))
         t=int(input("Tinggi?"))
-        print("Luas=", a*t*1/2)
+        b=int(input("sisi miring (b)?"))  # perlu input sisi ketiga untuk segitiga
+        luas=a*t*1/2
+        keliling=a+t+b
+        print("Luas=", luas)
+        print("Keliling =", keliling)
     elif choice == 3:
         r=int(input("Radius?"))
-        print(r*r*math.pi)
+        luas=r*r*math.pi
+        keliling=2*math.pi*r
+        print(f"Luas={luas}")
+        print(f"Keliling={keliling}")
     elif choice == 4:
         break
     else:
